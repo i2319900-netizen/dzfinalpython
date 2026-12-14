@@ -1,0 +1,10 @@
+type,value,details,action,risk_score,risk_level
+blocked_ip,40.80.148.42,"538 alerts against 192.168.250.70, top signature: ET WEB_SERVER Script tag in URI, Possible Cross Site Scripting Attempt",added to blocklist.csv (imitation),98,critical
+critical_cve,CVE-2014-6271,"CVSS 9.8, published 2014-09-24, 36 alerts",notify admins: check and install updates,98,critical
+critical_cve,CVE-2015-1635,"CVSS 9.8, published 2015-04-14, 1 alert",notify admins: check and install updates,79,high
+critical_cve,CVE-2012-3152,"CVSS 9.1, published 2012-10-16, 1 alert",notify admins: check and install updates,74,high
+internal_host,192.168.250.70,"51 alerts, top signature: GPL WEB_SERVER 403 Forbidden",logged,20,low
+internal_host,192.168.250.20,"34 alerts, top signature: SURICATA DNS malformed request data",logged,20,low
+heavy_dns,192.168.250.20,"234 DNS queries, 49 NXDOMAIN answers",logged,20,low
+heavy_dns,192.168.250.100,"232 DNS queries, 57 NXDOMAIN answers",logged,20,low
+heavy_dns,192.168.250.40,"115 DNS queries, 113 NXDOMAIN answers",logged,20,low

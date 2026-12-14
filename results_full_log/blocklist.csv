@@ -1,0 +1,4 @@
+ip,alerts,targets,top_signature,risk_score
+40.80.148.42,538,192.168.250.70,"ET WEB_SERVER Script tag in URI, Possible Cross Site Scripting Attempt",98
+85.93.4.54,1,192.168.250.100,ETPRO TROJAN Ransomware/Cerber Checkin Error ICMP Response,81
+85.93.43.236,1,192.168.250.100,ETPRO TROJAN Ransomware/Cerber Checkin Error ICMP Response,81

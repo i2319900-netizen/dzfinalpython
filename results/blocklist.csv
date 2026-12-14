@@ -1,0 +1,2 @@
+ip,alerts,targets,top_signature,risk_score
+40.80.148.42,538,192.168.250.70,"ET WEB_SERVER Script tag in URI, Possible Cross Site Scripting Attempt",98

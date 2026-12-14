@@ -1,0 +1,10 @@
+{
+    "suricata_log": "data/suricata_sample.json.gz",
+    "results_dir": "results",
+    "cvss_limit": 7.0,
+    "alerts_limit": 20,
+    "dns_limit": 20,
+    "risk_critical": 80,
+    "risk_high": 60,
+    "risk_medium": 30
+}

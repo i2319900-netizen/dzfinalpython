@@ -1,0 +1,40 @@
+type,value,details,action,risk_score,risk_level
+blocked_ip,40.80.148.42,"538 alerts against 192.168.250.70, top signature: ET WEB_SERVER Script tag in URI, Possible Cross Site Scripting Attempt",added to blocklist.csv (imitation),98,critical
+critical_cve,CVE-2014-6271,"CVSS 9.8, published 2014-09-24, 36 alerts",notify admins: check and install updates,98,critical
+internal_host,192.168.250.100,"4 alerts, top signature: ETPRO TROJAN Ransomware/Cerber Onion Domain Lookup",notify: check the host,84,critical
+blocked_ip,85.93.4.54,"1 alert against 192.168.250.100, top signature: ETPRO TROJAN Ransomware/Cerber Checkin Error ICMP Response",added to blocklist.csv (imitation),81,critical
+blocked_ip,85.93.43.236,"1 alert against 192.168.250.100, top signature: ETPRO TROJAN Ransomware/Cerber Checkin Error ICMP Response",added to blocklist.csv (imitation),81,critical
+critical_cve,CVE-2015-1635,"CVSS 9.8, published 2015-04-14, 2 alerts",notify admins: check and install updates,80,critical
+critical_cve,CVE-2012-3152,"CVSS 9.1, published 2012-10-16, 1 alert",notify admins: check and install updates,74,high
+internal_host,192.168.250.20,"742 alerts, top signature: SURICATA DNS malformed request data",logged,20,low
+internal_host,192.168.250.70,"51 alerts, top signature: GPL WEB_SERVER 403 Forbidden",logged,20,low
+internal_host,192.168.2.50,"21 alerts, top signature: ET DOS Microsoft Remote Desktop (RDP) Syn then Reset 30 Second DoS Attempt",logged,20,low
+heavy_dns,192.168.225.111,"4241 DNS queries, 5116 NXDOMAIN answers",logged,20,low
+heavy_dns,192.168.225.96,"1846 DNS queries, 2276 NXDOMAIN answers",logged,20,low
+heavy_dns,192.168.229.203,"1794 DNS queries, 2176 NXDOMAIN answers",logged,20,low
+heavy_dns,192.168.250.20,"1438 DNS queries, 366 NXDOMAIN answers",logged,20,low
+heavy_dns,192.168.250.100,"1345 DNS queries, 370 NXDOMAIN answers",logged,20,low
+heavy_dns,192.168.225.45,"631 DNS queries, 710 NXDOMAIN answers",logged,20,low
+heavy_dns,192.168.225.46,"606 DNS queries, 725 NXDOMAIN answers",logged,20,low
+heavy_dns,192.168.225.44,"550 DNS queries, 756 NXDOMAIN answers",logged,20,low
+heavy_dns,192.168.224.97,"453 DNS queries, 455 NXDOMAIN answers",logged,20,low
+heavy_dns,192.168.230.46,"448 DNS queries, 465 NXDOMAIN answers",logged,20,low
+heavy_dns,192.168.229.252,"447 DNS queries, 517 NXDOMAIN answers",logged,20,low
+heavy_dns,192.168.230.21,"442 DNS queries, 514 NXDOMAIN answers",logged,20,low
+heavy_dns,192.168.230.31,"440 DNS queries, 514 NXDOMAIN answers",logged,20,low
+heavy_dns,192.168.224.87,"437 DNS queries, 455 NXDOMAIN answers",logged,20,low
+heavy_dns,192.168.224.18,"437 DNS queries, 512 NXDOMAIN answers",logged,20,low
+heavy_dns,192.168.224.20,"437 DNS queries, 507 NXDOMAIN answers",logged,20,low
+heavy_dns,192.168.224.26,"434 DNS queries, 482 NXDOMAIN answers",logged,20,low
+heavy_dns,192.168.224.43,"433 DNS queries, 476 NXDOMAIN answers",logged,20,low
+heavy_dns,192.168.230.27,"432 DNS queries, 488 NXDOMAIN answers",logged,20,low
+heavy_dns,192.168.224.95,"431 DNS queries, 510 NXDOMAIN answers",logged,20,low
+heavy_dns,192.168.224.92,"429 DNS queries, 501 NXDOMAIN answers",logged,20,low
+heavy_dns,192.168.224.31,"429 DNS queries, 500 NXDOMAIN answers",logged,20,low
+heavy_dns,192.168.230.10,"429 DNS queries, 489 NXDOMAIN answers",logged,20,low
+heavy_dns,192.168.230.33,"428 DNS queries, 510 NXDOMAIN answers",logged,20,low
+heavy_dns,192.168.224.86,"427 DNS queries, 531 NXDOMAIN answers",logged,20,low
+heavy_dns,192.168.230.28,"426 DNS queries, 505 NXDOMAIN answers",logged,20,low
+heavy_dns,192.168.224.39,"426 DNS queries, 474 NXDOMAIN answers",logged,20,low
+heavy_dns,192.168.224.17,"425 DNS queries, 475 NXDOMAIN answers",logged,20,low
+external_ip,85.93.16.47,"2 alerts against 192.168.250.100, top signature: ET TOR Known Tor Relay/Router (Not Exit) Node Traffic group 582",logged,2,low

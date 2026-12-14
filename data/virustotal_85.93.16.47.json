@@ -1,0 +1,1406 @@
+{
+  "data": {
+    "id": "85.93.16.47",
+    "type": "ip_address",
+    "links": {
+      "self": "https://www.virustotal.com/api/v3/ip_addresses/85.93.16.47"
+    },
+    "attributes": {
+      "asn": 197549,
+      "last_modification_date": 1762888243,
+      "tags": [],
+      "reputation": 0,
+      "whois": "inetnum: 85.93.0.0 - 85.93.31.255\nnetname: DE-GHOSTNET-20041207\ncountry: DE\norg: ORG-GG3-RIPE\nadmin-c: GN-RIPE\ntech-c: GN-RIPE\nmnt-routes: GHOSTNET-MNT\nstatus: ALLOCATED PA\nmnt-by: GHOSTNET-MNT\nmnt-by: RIPE-NCC-HM-MNT\ncreated: 2018-12-07T12:55:58Z\nlast-modified: 2021-05-26T20:00:05Z\nsource: RIPE\norganisation: ORG-GG3-RIPE\norg-name: GHOSTnet GmbH\ncountry: DE\norg-type: LIR\naddress: Am Dachsbau 17\naddress: 65812\naddress: Bad Soden a.Ts.\naddress: GERMANY\nphone: +49 6172 185025\nfax-no: +49 6172 185029\nadmin-c: GNSB-RIPE\nadmin-c: GN-RIPE\nadmin-c: GNSG-RIPE\ntech-c: GN-RIPE\nabuse-c: GN-RIPE\nmnt-ref: RIPE-NCC-HM-MNT\nmnt-ref: GHOSTNET-MNT\nmnt-by: RIPE-NCC-HM-MNT\nmnt-by: GHOSTNET-MNT\ncreated: 2004-04-17T11:07:35Z\nlast-modified: 2020-12-16T13:16:24Z\nsource: RIPE # Filtered\nrole: GHOSTnet GmbH\nadmin-c: GNSG-RIPE\ntech-c: GNSG-RIPE\naddress: Am Dachsbau 17\naddress: 65812 Bad Soden a. Ts.\naddress: Deutschland\nphone: +49 6172 185025\nfax-no: +49 6172 185029\nnic-hdl: GN-RIPE\nabuse-mailbox: abuse@ghostnet.de\nmnt-by: GHOSTNET-MNT\ncreated: 2003-04-17T02:22:16Z\nlast-modified: 2017-11-10T09:36:32Z\nsource: RIPE # Filtered\nroute: 85.93.0.0/19\ndescr: IP Interactive\norigin: AS12586\nmnt-by: GHOSTNET-MNT\ncreated: 2015-06-20T10:16:04Z\nlast-modified: 2021-05-26T20:09:05Z\nsource: RIPE\n",
+      "network": "85.93.16.0/22",
+      "last_analysis_results": {
+        "Acronis": {
+          "method": "blacklist",
+          "engine_name": "Acronis",
+          "category": "undetected",
+          "result": "unrated"
+        },
+        "0xSI_f33d": {
+          "method": "blacklist",
+          "engine_name": "0xSI_f33d",
+          "category": "undetected",
+          "result": "unrated"
+        },
+        "Abusix": {
+          "method": "blacklist",
+          "engine_name": "Abusix",
+          "category": "undetected",
+          "result": "unrated"
+        },
+        "ADMINUSLabs": {
+          "method": "blacklist",
+          "engine_name": "ADMINUSLabs",
+          "category": "undetected",
+          "result": "unrated"
+        },
+        "Axur": {
+          "method": "blacklist",
+          "engine_name": "Axur",
+          "category": "undetected",
+          "result": "unrated"
+        },
+        "ChainPatrol": {
+          "method": "blacklist",
+          "engine_name": "ChainPatrol",
+          "category": "undetected",
+          "result": "unrated"
+        },
+        "Criminal IP": {
+          "method": "blacklist",
+          "engine_name": "Criminal IP",
+          "category": "undetected",
+          "result": "unrated"
+        },
+        "AILabs (MONITORAPP)": {
+          "method": "blacklist",
+          "engine_name": "AILabs (MONITORAPP)",
+          "category": "undetected",
+          "result": "unrated"
+        },
+        "AlienVault": {
+          "method": "blacklist",
+          "engine_name": "AlienVault",
+          "category": "undetected",
+          "result": "unrated"
+        },
+        "alphaMountain.ai": {
+          "method": "blacklist",
+          "engine_name": "alphaMountain.ai",
+          "category": "undetected",
+          "result": "unrated"
+        },
+        "AlphaSOC": {
+          "method": "blacklist",
+          "engine_name": "AlphaSOC",
+          "category": "undetected",
+          "result": "unrated"
+        },
+        "Antiy-AVL": {
+          "method": "blacklist",
+          "engine_name": "Antiy-AVL",
+          "category": "undetected",
+          "result": "unrated"
+        },
+        "ArcSight Threat Intelligence": {
+          "method": "blacklist",
+          "engine_name": "ArcSight Threat Intelligence",
+          "category": "undetected",
+          "result": "unrated"
+        },
+        "AutoShun": {
+          "method": "blacklist",
+          "engine_name": "AutoShun",
+          "category": "undetected",
+          "result": "unrated"
+        },
+        "Bfore.Ai PreCrime": {
+          "method": "blacklist",
+          "engine_name": "Bfore.Ai PreCrime",
+          "category": "undetected",
+          "result": "unrated"
+        },
+        "BitDefender": {
+          "method": "blacklist",
+          "engine_name": "BitDefender",
+          "category": "undetected",
+          "result": "unrated"
+        },
+        "Bkav": {
+          "method": "blacklist",
+          "engine_name": "Bkav",
+          "category": "undetected",
+          "result": "unrated"
+        },
+        "Blueliv": {
+          "method": "blacklist",
+          "engine_name": "Blueliv",
+          "category": "undetected",
+          "result": "unrated"
+        },
+        "Certego": {
+          "method": "blacklist",
+          "engine_name": "Certego",
+          "category": "undetected",
+          "result": "unrated"
+        },
+        "Chong Lua Dao": {
+          "method": "blacklist",
+          "engine_name": "Chong Lua Dao",
+          "category": "undetected",
+          "result": "unrated"
+        },
+        "CINS Army": {
+          "method": "blacklist",
+          "engine_name": "CINS Army",
+          "category": "undetected",
+          "result": "unrated"
+        },
+        "CRDF": {
+          "method": "blacklist",
+          "engine_name": "CRDF",
+          "category": "undetected",
+          "result": "unrated"
+        },
+        "CSIS Security Group": {
+          "method": "blacklist",
+          "engine_name": "CSIS Security Group",
+          "category": "undetected",
+          "result": "unrated"
+        },
+        "Snort IP sample list": {
+          "method": "blacklist",
+          "engine_name": "Snort IP sample list",
+          "category": "undetected",
+          "result": "unrated"
+        },
+        "CMC Threat Intelligence": {
+          "method": "blacklist",
+          "engine_name": "CMC Threat Intelligence",
+          "category": "undetected",
+          "result": "unrated"
+        },
+        "CTX AI": {
+          "method": "blacklist",
+          "engine_name": "CTX AI",
+          "category": "undetected",
+          "result": "unrated"
+        },
+        "Cyan": {
+          "method": "blacklist",
+          "engine_name": "Cyan",
+          "category": "undetected",
+          "result": "unrated"
+        },
+        "Cyble": {
+          "method": "blacklist",
+          "engine_name": "Cyble",
+          "category": "undetected",
+          "result": "unrated"
+        },
+        "CyRadar": {
+          "method": "blacklist",
+          "engine_name": "CyRadar",
+          "category": "undetected",
+          "result": "unrated"
+        },
+        "DNS8": {
+          "method": "blacklist",
+          "engine_name": "DNS8",
+          "category": "undetected",
+          "result": "unrated"
+        },
+        "Dr.Web": {
+          "method": "blacklist",
+          "engine_name": "Dr.Web",
+          "category": "undetected",
+          "result": "unrated"
+        },
+        "Ermes": {
+          "method": "blacklist",
+          "engine_name": "Ermes",
+          "category": "undetected",
+          "result": "unrated"
+        },
+        "ESET": {
+          "method": "blacklist",
+          "engine_name": "ESET",
+          "category": "undetected",
+          "result": "unrated"
+        },
+        "ESTsecurity": {
+          "method": "blacklist",
+          "engine_name": "ESTsecurity",
+          "category": "undetected",
+          "result": "unrated"
+        },
+        "EmergingThreats": {
+          "method": "blacklist",
+          "engine_name": "EmergingThreats",
+          "category": "undetected",
+          "result": "unrated"
+        },
+        "Emsisoft": {
+          "method": "blacklist",
+          "engine_name": "Emsisoft",
+          "category": "undetected",
+          "result": "unrated"
+        },
+        "Forcepoint ThreatSeeker": {
+          "method": "blacklist",
+          "engine_name": "Forcepoint ThreatSeeker",
+          "category": "undetected",
+          "result": "unrated"
+        },
+        "Fortinet": {
+          "method": "blacklist",
+          "engine_name": "Fortinet",
+          "category": "undetected",
+          "result": "unrated"
+        },
+        "Fortra": {
+          "method": "blacklist",
+          "engine_name": "Fortra",
+          "category": "undetected",
+          "result": "unrated"
+        },
+        "G-Data": {
+          "method": "blacklist",
+          "engine_name": "G-Data",
+          "category": "undetected",
+          "result": "unrated"
+        },
+        "GCP Abuse Intelligence": {
+          "method": "blacklist",
+          "engine_name": "GCP Abuse Intelligence",
+          "category": "undetected",
+          "result": "unrated"
+        },
+        "Google Safe Browsing": {
+          "method": "blacklist",
+          "engine_name": "Google Safe Browsing",
+          "category": "undetected",
+          "result": "unrated"
+        },
+        "GreenSnow": {
+          "method": "blacklist",
+          "engine_name": "GreenSnow",
+          "category": "undetected",
+          "result": "unrated"
+        },
+        "GreyNoise": {
+          "method": "blacklist",
+          "engine_name": "GreyNoise",
+          "category": "undetected",
+          "result": "unrated"
+        },
+        "Gridinsoft": {
+          "method": "blacklist",
+          "engine_name": "Gridinsoft",
+          "category": "undetected",
+          "result": "unrated"
+        },
+        "Guardpot": {
+          "method": "blacklist",
+          "engine_name": "Guardpot",
+          "category": "undetected",
+          "result": "unrated"
+        },
+        "Heimdal Security": {
+          "method": "blacklist",
+          "engine_name": "Heimdal Security",
+          "category": "undetected",
+          "result": "unrated"
+        },
+        "Hunt.io Intelligence": {
+          "method": "blacklist",
+          "engine_name": "Hunt.io Intelligence",
+          "category": "undetected",
+          "result": "unrated"
+        },
+        "IPsum": {
+          "method": "blacklist",
+          "engine_name": "IPsum",
+          "category": "undetected",
+          "result": "unrated"
+        },
+        "Juniper Networks": {
+          "method": "blacklist",
+          "engine_name": "Juniper Networks",
+          "category": "undetected",
+          "result": "unrated"
+        },
+        "Kaspersky": {
+          "method": "blacklist",
+          "engine_name": "Kaspersky",
+          "category": "undetected",
+          "result": "unrated"
+        },
+        "LevelBlue": {
+          "method": "blacklist",
+          "engine_name": "LevelBlue",
+          "category": "undetected",
+          "result": "unrated"
+        },
+        "Lionic": {
+          "method": "blacklist",
+          "engine_name": "Lionic",
+          "category": "undetected",
+          "result": "unrated"
+        },
+        "Lumu": {
+          "method": "blacklist",
+          "engine_name": "Lumu",
+          "category": "undetected",
+          "result": "unrated"
+        },
+        "MalwarePatrol": {
+          "method": "blacklist",
+          "engine_name": "MalwarePatrol",
+          "category": "undetected",
+          "result": "unrated"
+        },
+        "MalwareURL": {
+          "method": "blacklist",
+          "engine_name": "MalwareURL",
+          "category": "undetected",
+          "result": "unrated"
+        },
+        "Malwared": {
+          "method": "blacklist",
+          "engine_name": "Malwared",
+          "category": "undetected",
+          "result": "unrated"
+        },
+        "Mimecast": {
+          "method": "blacklist",
+          "engine_name": "Mimecast",
+          "category": "undetected",
+          "result": "unrated"
+        },
+        "Netcraft": {
+          "method": "blacklist",
+          "engine_name": "Netcraft",
+          "category": "undetected",
+          "result": "unrated"
+        },
+        "OpenPhish": {
+          "method": "blacklist",
+          "engine_name": "OpenPhish",
+          "category": "undetected",
+          "result": "unrated"
+        },
+        "Orcapot": {
+          "method": "blacklist",
+          "engine_name": "Orcapot",
+          "category": "undetected",
+          "result": "unrated"
+        },
+        "Phishing Database": {
+          "method": "blacklist",
+          "engine_name": "Phishing Database",
+          "category": "undetected",
+          "result": "unrated"
+        },
+        "PhishFort": {
+          "method": "blacklist",
+          "engine_name": "PhishFort",
+          "category": "undetected",
+          "result": "unrated"
+        },
+        "Phishtank": {
+          "method": "blacklist",
+          "engine_name": "Phishtank",
+          "category": "undetected",
+          "result": "unrated"
+        },
+        "PREBYTES": {
+          "method": "blacklist",
+          "engine_name": "PREBYTES",
+          "category": "undetected",
+          "result": "unrated"
+        },
+        "PrecisionSec": {
+          "method": "blacklist",
+          "engine_name": "PrecisionSec",
+          "category": "undetected",
+          "result": "unrated"
+        },
+        "Quick Heal": {
+          "method": "blacklist",
+          "engine_name": "Quick Heal",
+          "category": "undetected",
+          "result": "unrated"
+        },
+        "Quttera": {
+          "method": "blacklist",
+          "engine_name": "Quttera",
+          "category": "undetected",
+          "result": "unrated"
+        },
+        "SafeToOpen": {
+          "method": "blacklist",
+          "engine_name": "SafeToOpen",
+          "category": "undetected",
+          "result": "unrated"
+        },
+        "Sansec eComscan": {
+          "method": "blacklist",
+          "engine_name": "Sansec eComscan",
+          "category": "undetected",
+          "result": "unrated"
+        },
+        "Scantitan": {
+          "method": "blacklist",
+          "engine_name": "Scantitan",
+          "category": "undetected",
+          "result": "unrated"
+        },
+        "SCUMWARE.org": {
+          "method": "blacklist",
+          "engine_name": "SCUMWARE.org",
+          "category": "undetected",
+          "result": "unrated"
+        },
+        "Seclookup": {
+          "method": "blacklist",
+          "engine_name": "Seclookup",
+          "category": "undetected",
+          "result": "unrated"
+        },
+        "SecureBrain": {
+          "method": "blacklist",
+          "engine_name": "SecureBrain",
+          "category": "undetected",
+          "result": "unrated"
+        },
+        "SOCRadar": {
+          "method": "blacklist",
+          "engine_name": "SOCRadar",
+          "category": "undetected",
+          "result": "unrated"
+        },
+        "Sophos": {
+          "method": "blacklist",
+          "engine_name": "Sophos",
+          "category": "undetected",
+          "result": "unrated"
+        },
+        "StopForumSpam": {
+          "method": "blacklist",
+          "engine_name": "StopForumSpam",
+          "category": "undetected",
+          "result": "unrated"
+        },
+        "Sucuri SiteCheck": {
+          "method": "blacklist",
+          "engine_name": "Sucuri SiteCheck",
+          "category": "undetected",
+          "result": "unrated"
+        },
+        "Synthient": {
+          "method": "blacklist",
+          "engine_name": "Synthient",
+          "category": "undetected",
+          "result": "unrated"
+        },
+        "ThreatHive": {
+          "method": "blacklist",
+          "engine_name": "ThreatHive",
+          "category": "undetected",
+          "result": "unrated"
+        },
+        "URLhaus": {
+          "method": "blacklist",
+          "engine_name": "URLhaus",
+          "category": "undetected",
+          "result": "unrated"
+        },
+        "URLQuery": {
+          "method": "blacklist",
+          "engine_name": "URLQuery",
+          "category": "undetected",
+          "result": "unrated"
+        },
+        "Viettel Threat Intelligence": {
+          "method": "blacklist",
+          "engine_name": "Viettel Threat Intelligence",
+          "category": "undetected",
+          "result": "unrated"
+        },
+        "VIPRE": {
+          "method": "blacklist",
+          "engine_name": "VIPRE",
+          "category": "undetected",
+          "result": "unrated"
+        },
+        "VX Vault": {
+          "method": "blacklist",
+          "engine_name": "VX Vault",
+          "category": "undetected",
+          "result": "unrated"
+        },
+        "ViriBack": {
+          "method": "blacklist",
+          "engine_name": "ViriBack",
+          "category": "undetected",
+          "result": "unrated"
+        },
+        "Webroot": {
+          "method": "blacklist",
+          "engine_name": "Webroot",
+          "category": "undetected",
+          "result": "unrated"
+        },
+        "Yandex Safebrowsing": {
+          "method": "blacklist",
+          "engine_name": "Yandex Safebrowsing",
+          "category": "undetected",
+          "result": "unrated"
+        },
+        "ZeroCERT": {
+          "method": "blacklist",
+          "engine_name": "ZeroCERT",
+          "category": "undetected",
+          "result": "unrated"
+        },
+        "desenmascara.me": {
+          "method": "blacklist",
+          "engine_name": "desenmascara.me",
+          "category": "undetected",
+          "result": "unrated"
+        },
+        "Xcitium Verdict Cloud": {
+          "method": "blacklist",
+          "engine_name": "Xcitium Verdict Cloud",
+          "category": "undetected",
+          "result": "unrated"
+        },
+        "ZeroFox": {
+          "method": "blacklist",
+          "engine_name": "ZeroFox",
+          "category": "undetected",
+          "result": "unrated"
+        }
+      },
+      "rdap": {
+        "object_class_name": "ip network",
+        "handle": "85.93.0.0 - 85.93.31.255",
+        "start_address": "85.93.0.0",
+        "end_address": "85.93.31.255",
+        "ip_version": "v4",
+        "name": "DE-GHOSTNET-20041207",
+        "type": "ALLOCATED PA",
+        "country": "DE",
+        "parent_handle": "0.0.0.0 - 255.255.255.255",
+        "status": [
+          "active"
+        ],
+        "links": [
+          {
+            "href": "https://rdap.db.ripe.net/ips/rirSearch1/rdap-up/85.93.0.0%20-%2085.93.31.255",
+            "rel": "rdap-up",
+            "type": "application/rdap+json",
+            "value": "https://rdap.db.ripe.net/ip/85.93.16.47",
+            "title": "",
+            "media": "",
+            "href_lang": []
+          },
+          {
+            "href": "https://rdap.db.ripe.net/ips/rirSearch1/rdap-up/85.93.0.0%20-%2085.93.31.255?status=active",
+            "rel": "rdap-up rdap-active",
+            "type": "application/rdap+json",
+            "value": "https://rdap.db.ripe.net/ip/85.93.16.47",
+            "title": "",
+            "media": "",
+            "href_lang": []
+          },
+          {
+            "href": "https://rdap.db.ripe.net/ips/rirSearch1/rdap-down/85.93.0.0%20-%2085.93.31.255",
+            "rel": "rdap-down",
+            "type": "application/rdap+json",
+            "value": "https://rdap.db.ripe.net/ip/85.93.16.47",
+            "title": "",
+            "media": "",
+            "href_lang": []
+          },
+          {
+            "href": "https://rdap.db.ripe.net/ips/rirSearch1/rdap-top/85.93.0.0%20-%2085.93.31.255",
+            "rel": "rdap-top",
+            "type": "application/rdap+json",
+            "value": "https://rdap.db.ripe.net/ip/85.93.16.47",
+            "title": "",
+            "media": "",
+            "href_lang": []
+          },
+          {
+            "href": "https://rdap.db.ripe.net/ips/rirSearch1/rdap-top/85.93.0.0%20-%2085.93.31.255?status=active",
+            "rel": "rdap-top rdap-active",
+            "type": "application/rdap+json",
+            "value": "https://rdap.db.ripe.net/ip/85.93.16.47",
+            "title": "",
+            "media": "",
+            "href_lang": []
+          },
+          {
+            "href": "https://rdap.db.ripe.net/ips/rirSearch1/rdap-bottom/85.93.0.0%20-%2085.93.31.255",
+            "rel": "rdap-bottom",
+            "type": "application/rdap+json",
+            "value": "https://rdap.db.ripe.net/ip/85.93.16.47",
+            "title": "",
+            "media": "",
+            "href_lang": []
+          },
+          {
+            "href": "https://rdap.db.ripe.net/ip/85.93.16.47",
+            "rel": "self",
+            "type": "application/rdap+json",
+            "value": "https://rdap.db.ripe.net/ip/85.93.16.47",
+            "title": "",
+            "media": "",
+            "href_lang": []
+          },
+          {
+            "href": "http://www.ripe.net/data-tools/support/documentation/terms",
+            "rel": "copyright",
+            "value": "http://www.ripe.net/data-tools/support/documentation/terms",
+            "type": "",
+            "title": "",
+            "media": "",
+            "href_lang": []
+          }
+        ],
+        "notices": [
+          {
+            "title": "Filtered",
+            "description": [
+              "This output has been filtered."
+            ],
+            "links": [],
+            "type": ""
+          },
+          {
+            "title": "Whois Inaccuracy Reporting",
+            "description": [
+              "If you see inaccuracies in the results, please visit:"
+            ],
+            "links": [
+              {
+                "href": "https://www.ripe.net/contact-form?topic=ripe_dbm&show_form=true",
+                "rel": "inaccuracy-report",
+                "type": "text/html",
+                "value": "https://rdap.db.ripe.net/ip/85.93.16.47",
+                "title": "",
+                "media": "",
+                "href_lang": []
+              }
+            ],
+            "type": ""
+          },
+          {
+            "title": "Source",
+            "description": [
+              "Objects returned came from source",
+              "RIPE"
+            ],
+            "links": [],
+            "type": ""
+          },
+          {
+            "title": "Terms and Conditions",
+            "description": [
+              "This is the RIPE Database query service. The objects are in RDAP format."
+            ],
+            "links": [
+              {
+                "href": "http://www.ripe.net/db/support/db-terms-conditions.pdf",
+                "rel": "terms-of-service",
+                "type": "application/pdf",
+                "value": "https://rdap.db.ripe.net/ip/85.93.16.47",
+                "title": "",
+                "media": "",
+                "href_lang": []
+              }
+            ],
+            "type": ""
+          }
+        ],
+        "events": [
+          {
+            "event_action": "registration",
+            "event_date": "2018-12-07T12:55:58Z",
+            "event_actor": "",
+            "links": []
+          },
+          {
+            "event_action": "last changed",
+            "event_date": "2021-05-26T20:00:05Z",
+            "event_actor": "",
+            "links": []
+          }
+        ],
+        "rdap_conformance": [
+          "geofeed1",
+          "rirSearch1",
+          "ips",
+          "cidr0",
+          "rdap_level_0",
+          "nro_rdap_profile_0",
+          "redacted"
+        ],
+        "entities": [
+          {
+            "object_class_name": "entity",
+            "handle": "GHOSTNET-MNT",
+            "vcard_array": [
+              {
+                "name": "version",
+                "type": "text",
+                "values": [
+                  "4.0"
+                ],
+                "parameters": {}
+              },
+              {
+                "name": "fn",
+                "type": "text",
+                "values": [
+                  "GHOSTNET-MNT"
+                ],
+                "parameters": {}
+              },
+              {
+                "name": "kind",
+                "type": "text",
+                "values": [
+                  "individual"
+                ],
+                "parameters": {}
+              }
+            ],
+            "roles": [
+              "registrant"
+            ],
+            "links": [
+              {
+                "href": "https://rdap.db.ripe.net/entity/GHOSTNET-MNT",
+                "rel": "self",
+                "value": "https://rdap.db.ripe.net/ip/85.93.16.47",
+                "type": "",
+                "title": "",
+                "media": "",
+                "href_lang": []
+              },
+              {
+                "href": "http://www.ripe.net/data-tools/support/documentation/terms",
+                "rel": "copyright",
+                "value": "http://www.ripe.net/data-tools/support/documentation/terms",
+                "type": "",
+                "title": "",
+                "media": "",
+                "href_lang": []
+              }
+            ],
+            "public_ids": [],
+            "entities": [],
+            "remarks": [],
+            "events": [],
+            "as_event_actor": [],
+            "status": [],
+            "port43": "",
+            "networks": [],
+            "autnums": [],
+            "url": "",
+            "lang": "",
+            "rdap_conformance": []
+          },
+          {
+            "object_class_name": "entity",
+            "handle": "GN-RIPE",
+            "vcard_array": [
+              {
+                "name": "version",
+                "type": "text",
+                "values": [
+                  "4.0"
+                ],
+                "parameters": {}
+              },
+              {
+                "name": "fn",
+                "type": "text",
+                "values": [
+                  "GHOSTnet GmbH"
+                ],
+                "parameters": {}
+              },
+              {
+                "name": "kind",
+                "type": "text",
+                "values": [
+                  "group"
+                ],
+                "parameters": {}
+              },
+              {
+                "name": "adr",
+                "parameters": {
+                  "label": [
+                    "Am Dachsbau 17\n65812 Bad Soden a. Ts.\nDeutschland"
+                  ]
+                },
+                "type": "text",
+                "values": [
+                  "",
+                  "",
+                  "",
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              },
+              {
+                "name": "tel",
+                "parameters": {
+                  "type": [
+                    "voice"
+                  ]
+                },
+                "type": "text",
+                "values": [
+                  "+49 6172 185025"
+                ]
+              },
+              {
+                "name": "tel",
+                "parameters": {
+                  "type": [
+                    "fax"
+                  ]
+                },
+                "type": "text",
+                "values": [
+                  "+49 6172 185029"
+                ]
+              },
+              {
+                "name": "email",
+                "parameters": {
+                  "type": [
+                    "abuse"
+                  ]
+                },
+                "type": "text",
+                "values": [
+                  "abuse@ghostnet.de"
+                ]
+              }
+            ],
+            "roles": [
+              "administrative",
+              "technical"
+            ],
+            "links": [
+              {
+                "href": "https://rdap.db.ripe.net/entity/GN-RIPE",
+                "rel": "self",
+                "value": "https://rdap.db.ripe.net/ip/85.93.16.47",
+                "type": "",
+                "title": "",
+                "media": "",
+                "href_lang": []
+              },
+              {
+                "href": "http://www.ripe.net/data-tools/support/documentation/terms",
+                "rel": "copyright",
+                "value": "http://www.ripe.net/data-tools/support/documentation/terms",
+                "type": "",
+                "title": "",
+                "media": "",
+                "href_lang": []
+              }
+            ],
+            "public_ids": [],
+            "entities": [],
+            "remarks": [],
+            "events": [],
+            "as_event_actor": [],
+            "status": [],
+            "port43": "",
+            "networks": [],
+            "autnums": [],
+            "url": "",
+            "lang": "",
+            "rdap_conformance": []
+          },
+          {
+            "object_class_name": "entity",
+            "handle": "ORG-GG3-RIPE",
+            "vcard_array": [
+              {
+                "name": "version",
+                "type": "text",
+                "values": [
+                  "4.0"
+                ],
+                "parameters": {}
+              },
+              {
+                "name": "fn",
+                "type": "text",
+                "values": [
+                  "GHOSTnet GmbH"
+                ],
+                "parameters": {}
+              },
+              {
+                "name": "kind",
+                "type": "text",
+                "values": [
+                  "org"
+                ],
+                "parameters": {}
+              },
+              {
+                "name": "adr",
+                "parameters": {
+                  "label": [
+                    "Am Dachsbau 17\n65812\nBad Soden a.Ts.\nGERMANY"
+                  ]
+                },
+                "type": "text",
+                "values": [
+                  "",
+                  "",
+                  "",
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              },
+              {
+                "name": "tel",
+                "parameters": {
+                  "type": [
+                    "voice"
+                  ]
+                },
+                "type": "text",
+                "values": [
+                  "+49 6172 185025"
+                ]
+              },
+              {
+                "name": "tel",
+                "parameters": {
+                  "type": [
+                    "fax"
+                  ]
+                },
+                "type": "text",
+                "values": [
+                  "+49 6172 185029"
+                ]
+              }
+            ],
+            "roles": [
+              "registrant"
+            ],
+            "links": [
+              {
+                "href": "https://rdap.db.ripe.net/entity/ORG-GG3-RIPE",
+                "rel": "self",
+                "value": "https://rdap.db.ripe.net/ip/85.93.16.47",
+                "type": "",
+                "title": "",
+                "media": "",
+                "href_lang": []
+              },
+              {
+                "href": "http://www.ripe.net/data-tools/support/documentation/terms",
+                "rel": "copyright",
+                "value": "http://www.ripe.net/data-tools/support/documentation/terms",
+                "type": "",
+                "title": "",
+                "media": "",
+                "href_lang": []
+              }
+            ],
+            "public_ids": [],
+            "entities": [],
+            "remarks": [],
+            "events": [],
+            "as_event_actor": [],
+            "status": [],
+            "port43": "",
+            "networks": [],
+            "autnums": [],
+            "url": "",
+            "lang": "",
+            "rdap_conformance": []
+          },
+          {
+            "object_class_name": "entity",
+            "handle": "RIPE-NCC-HM-MNT",
+            "vcard_array": [
+              {
+                "name": "version",
+                "type": "text",
+                "values": [
+                  "4.0"
+                ],
+                "parameters": {}
+              },
+              {
+                "name": "fn",
+                "type": "text",
+                "values": [
+                  "RIPE-NCC-HM-MNT"
+                ],
+                "parameters": {}
+              },
+              {
+                "name": "kind",
+                "type": "text",
+                "values": [
+                  "individual"
+                ],
+                "parameters": {}
+              },
+              {
+                "name": "org",
+                "type": "text",
+                "values": [
+                  "ORG-NCC1-RIPE"
+                ],
+                "parameters": {}
+              }
+            ],
+            "roles": [
+              "registrant"
+            ],
+            "links": [
+              {
+                "href": "https://rdap.db.ripe.net/entity/RIPE-NCC-HM-MNT",
+                "rel": "self",
+                "value": "https://rdap.db.ripe.net/ip/85.93.16.47",
+                "type": "",
+                "title": "",
+                "media": "",
+                "href_lang": []
+              },
+              {
+                "href": "http://www.ripe.net/data-tools/support/documentation/terms",
+                "rel": "copyright",
+                "value": "http://www.ripe.net/data-tools/support/documentation/terms",
+                "type": "",
+                "title": "",
+                "media": "",
+                "href_lang": []
+              }
+            ],
+            "public_ids": [],
+            "entities": [],
+            "remarks": [],
+            "events": [],
+            "as_event_actor": [],
+            "status": [],
+            "port43": "",
+            "networks": [],
+            "autnums": [],
+            "url": "",
+            "lang": "",
+            "rdap_conformance": []
+          },
+          {
+            "object_class_name": "entity",
+            "handle": "GN-RIPE",
+            "vcard_array": [
+              {
+                "name": "version",
+                "type": "text",
+                "values": [
+                  "4.0"
+                ],
+                "parameters": {}
+              },
+              {
+                "name": "fn",
+                "type": "text",
+                "values": [
+                  "GHOSTnet GmbH"
+                ],
+                "parameters": {}
+              },
+              {
+                "name": "kind",
+                "type": "text",
+                "values": [
+                  "group"
+                ],
+                "parameters": {}
+              },
+              {
+                "name": "adr",
+                "parameters": {
+                  "label": [
+                    "Am Dachsbau 17\n65812 Bad Soden a. Ts.\nDeutschland"
+                  ]
+                },
+                "type": "text",
+                "values": [
+                  "",
+                  "",
+                  "",
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              },
+              {
+                "name": "tel",
+                "parameters": {
+                  "type": [
+                    "voice"
+                  ]
+                },
+                "type": "text",
+                "values": [
+                  "+49 6172 185025"
+                ]
+              },
+              {
+                "name": "tel",
+                "parameters": {
+                  "type": [
+                    "fax"
+                  ]
+                },
+                "type": "text",
+                "values": [
+                  "+49 6172 185029"
+                ]
+              },
+              {
+                "name": "email",
+                "parameters": {
+                  "type": [
+                    "abuse"
+                  ]
+                },
+                "type": "text",
+                "values": [
+                  "abuse@ghostnet.de"
+                ]
+              }
+            ],
+            "roles": [
+              "abuse"
+            ],
+            "entities": [
+              {
+                "object_class_name": "entity",
+                "handle": "GHOSTNET-MNT",
+                "vcard_array": [
+                  {
+                    "name": "version",
+                    "type": "text",
+                    "values": [
+                      "4.0"
+                    ],
+                    "parameters": {}
+                  },
+                  {
+                    "name": "fn",
+                    "type": "text",
+                    "values": [
+                      "GHOSTNET-MNT"
+                    ],
+                    "parameters": {}
+                  },
+                  {
+                    "name": "kind",
+                    "type": "text",
+                    "values": [
+                      "individual"
+                    ],
+                    "parameters": {}
+                  }
+                ],
+                "roles": [
+                  "registrant"
+                ],
+                "links": [
+                  {
+                    "href": "https://rdap.db.ripe.net/entity/GHOSTNET-MNT",
+                    "rel": "self",
+                    "value": "https://rdap.db.ripe.net/ip/85.93.16.47",
+                    "type": "",
+                    "title": "",
+                    "media": "",
+                    "href_lang": []
+                  },
+                  {
+                    "href": "http://www.ripe.net/data-tools/support/documentation/terms",
+                    "rel": "copyright",
+                    "value": "http://www.ripe.net/data-tools/support/documentation/terms",
+                    "type": "",
+                    "title": "",
+                    "media": "",
+                    "href_lang": []
+                  }
+                ],
+                "public_ids": [],
+                "entities": [],
+                "remarks": [],
+                "events": [],
+                "as_event_actor": [],
+                "status": [],
+                "port43": "",
+                "networks": [],
+                "autnums": [],
+                "url": "",
+                "lang": "",
+                "rdap_conformance": []
+              },
+              {
+                "object_class_name": "entity",
+                "handle": "GNSG-RIPE",
+                "vcard_array": [
+                  {
+                    "name": "version",
+                    "type": "text",
+                    "values": [
+                      "4.0"
+                    ],
+                    "parameters": {}
+                  },
+                  {
+                    "name": "fn",
+                    "type": "text",
+                    "values": [
+                      "Sebastian Grafmueller"
+                    ],
+                    "parameters": {}
+                  },
+                  {
+                    "name": "kind",
+                    "type": "text",
+                    "values": [
+                      "individual"
+                    ],
+                    "parameters": {}
+                  },
+                  {
+                    "name": "adr",
+                    "parameters": {
+                      "label": [
+                        "GHOSTnet GmbH\nAm Dachsbau 17\n65812 Bad Soden a.Ts.\nDeutschland"
+                      ]
+                    },
+                    "type": "text",
+                    "values": [
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      ""
+                    ]
+                  },
+                  {
+                    "name": "tel",
+                    "parameters": {
+                      "type": [
+                        "voice"
+                      ]
+                    },
+                    "type": "text",
+                    "values": [
+                      "+49 6172 185025"
+                    ]
+                  },
+                  {
+                    "name": "tel",
+                    "parameters": {
+                      "type": [
+                        "fax"
+                      ]
+                    },
+                    "type": "text",
+                    "values": [
+                      "+49 6172 185029"
+                    ]
+                  }
+                ],
+                "roles": [
+                  "administrative",
+                  "technical"
+                ],
+                "links": [
+                  {
+                    "href": "https://rdap.db.ripe.net/entity/GNSG-RIPE",
+                    "rel": "self",
+                    "value": "https://rdap.db.ripe.net/ip/85.93.16.47",
+                    "type": "",
+                    "title": "",
+                    "media": "",
+                    "href_lang": []
+                  },
+                  {
+                    "href": "http://www.ripe.net/data-tools/support/documentation/terms",
+                    "rel": "copyright",
+                    "value": "http://www.ripe.net/data-tools/support/documentation/terms",
+                    "type": "",
+                    "title": "",
+                    "media": "",
+                    "href_lang": []
+                  }
+                ],
+                "public_ids": [],
+                "entities": [],
+                "remarks": [],
+                "events": [],
+                "as_event_actor": [],
+                "status": [],
+                "port43": "",
+                "networks": [],
+                "autnums": [],
+                "url": "",
+                "lang": "",
+                "rdap_conformance": []
+              }
+            ],
+            "public_ids": [],
+            "remarks": [],
+            "links": [],
+            "events": [],
+            "as_event_actor": [],
+            "status": [],
+            "port43": "",
+            "networks": [],
+            "autnums": [],
+            "url": "",
+            "lang": "",
+            "rdap_conformance": []
+          }
+        ],
+        "port43": "whois.ripe.net",
+        "cidr0_cidrs": [
+          {
+            "v4prefix": "85.93.0.0",
+            "length": 19,
+            "v6prefix": ""
+          }
+        ],
+        "arin_originas0_originautnums": [],
+        "remarks": []
+      },
+      "regional_internet_registry": "RIPE NCC",
+      "country": "DE",
+      "last_analysis_date": 1760443541,
+      "total_votes": {
+        "harmless": 0,
+        "malicious": 0
+      },
+      "continent": "EU",
+      "as_owner": "GHOSTnet GmbH",
+      "last_analysis_stats": {
+        "malicious": 0,
+        "suspicious": 0,
+        "undetected": 92,
+        "harmless": 0,
+        "timeout": 0
+      },
+      "whois_date": 1672113173,
+      "first_seen_date": 1706523941
+    }
+  }
+}

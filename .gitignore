@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.env
+
+# Полный лог botsv1 (581 МБ) и дампы трафика не входят
+botsv1.suricata.json.gz
+*.pcap
